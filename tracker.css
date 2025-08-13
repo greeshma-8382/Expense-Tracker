@@ -1,0 +1,118 @@
+.header
+{
+    background-color: aqua;
+    color:white;
+    padding-left: 30px;
+    font-size: 35px;
+}
+.input-form{
+    display: flex;
+    justify-content: space-around;
+    border: 1px black solid;
+    width: 95%;
+    margin: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+    box-shadow: 0px 0px 10px black;
+    padding: 25px 10px;
+}
+
+#add-button{
+    background-color: aqua;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: x-large;
+    font-weight: 600;
+}
+.inputs{
+    width: 30%;
+}
+.cards{
+    display: flex;
+    width:95%;
+    margin: auto;
+    margin-top: 20px;
+    justify-content: space-between;
+    
+    
+}
+.card{
+    background-color: aqua;
+    color: black;
+    height: 150px;
+    box-shadow: 0px 0px 10px black;
+    width: 18rem;
+
+}
+.transaction-table{
+    width: 95%;
+    margin: auto;
+    margin-top: 10px;
+    border: 1px black solid;
+    border-radius: 8px;
+    overflow: hidden;
+    font-weight: 600;
+    box-shadow: 0px 10px 10px rgba(0,0,0,0.25);
+    padding: 0px 10px;
+
+}
+#header-row{
+    
+    background-color: aqua;
+}
+#header-row th{
+    padding: 15px 10px;
+}
+.delete-button,.delete-button:hover{
+    border: none black solid;
+    background-color: red;
+    width: 55px;
+    height: 50px;
+    border-radius: 50%;
+}
+@media only screen and (max-width: 768px){
+    .header{
+        background-color: black;
+    }
+    .input-form{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    .inputs{
+        width: 75%;
+    }
+    #add-button{
+        background-color:black;
+        border-radius: 8px;
+        width: 75%;
+    }
+    .cards{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .card{
+        background-color:white;
+        color: black;
+        height: 150px;
+        width: 150px;
+    }
+    #header-row{
+        color: white;
+        background-color:black;
+    }
+    .card-body h1 {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+    }
+    .card-body h1 img {
+        width: 20px; 
+        height: auto;
+        vertical-align: middle;
+    }
+}
